@@ -1,0 +1,32 @@
+{
+  "product-shot": {
+    "goal": "Create a premium commercial product image with clear silhouette and realistic materials.",
+    "composition": "Centered three-quarter hero shot, generous negative space, carefully controlled camera perspective.",
+    "lighting": "Large softbox key light, subtle rim lighting, natural contact shadow.",
+    "details": "Physically plausible reflections and textures, sharp edges, coherent geometry."
+  },
+  "character-sheet": {
+    "goal": "Design a consistent 3D-ready original character turnaround.",
+    "composition": "Three equal-scale orthographic views: front, left side, back. A-pose, neutral gray backdrop.",
+    "lighting": "Even neutral studio lighting with minimal cast shadows.",
+    "details": "Identical outfit, colors, proportions and equipment across views; readable silhouettes; no captions."
+  },
+  "cinematic": {
+    "goal": "Create a dramatic cinematic concept frame.",
+    "composition": "Strong focal point, layered depth, intentional framing and atmospheric perspective.",
+    "lighting": "Motivated cinematic lighting with grounded shadows and restrained bloom.",
+    "details": "Fine textures, natural scale relationships, volumetric atmosphere where appropriate."
+  },
+  "thumbnail": {
+    "goal": "Create a bold, readable social-media thumbnail.",
+    "composition": "One dominant focal subject, high visual hierarchy, enough space for optional added typography.",
+    "lighting": "High-contrast but legible lighting, clean background separation.",
+    "details": "Expressive visual storytelling and clean edges; do not fabricate UI or badges."
+  },
+  "ui-mockup": {
+    "goal": "Create a believable digital product interface concept.",
+    "composition": "Consistent grid, clear navigation, balanced spacing, accessible information hierarchy.",
+    "lighting": "Flat, neutral UI presentation without dramatic light effects.",
+    "details": "Readable labels, coherent controls and realistic component states; avoid false claims of functionality."
+  }
+}
